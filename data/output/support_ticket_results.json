@@ -10,7 +10,7 @@
     "recommended_action": "Process a refund for one of the duplicate charges of $29.99.",
     "requires_human": false,
     "resolution_reason": "The issue is straightforward and can be resolved by processing the refund without needing further information or human intervention.",
-    "response": "Dear Rahul Sharma,\n\nThank you for reaching out regarding the duplicate charges for your Premium subscription. I understand how concerning this can be, and I’m here to help. We will process a refund for one of the $29.99 charges shortly. You should see the refund reflected in your account within a few business days.\n\nIf you have any further questions or need assistance, please feel free to ask.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
+    "response": "Dear Rahul Sharma,\n\nThank you for reaching out regarding the duplicate charges for your Premium subscription. I understand how concerning this can be. I have processed a refund for one of the charges of $29.99, and you should see the amount credited back to your account shortly. If you have any further questions or need assistance, please feel free to ask.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
   },
   {
     "ticket_id": "TKT-1002",
@@ -23,7 +23,7 @@
     "recommended_action": "Forward the ticket to the technical support team for further investigation of the app crash issue.",
     "requires_human": true,
     "resolution_reason": "The issue involves a technical error that requires specialized knowledge to resolve, as it cannot be fixed through standard troubleshooting.",
-    "response": "Dear Priya Nair,\n\nThank you for reaching out and bringing this issue to our attention. I understand that the mobile app crashes when you try to access the Settings page, and I apologize for the inconvenience this has caused. I will escalate your ticket to our technical support team for further investigation. They have the specialized knowledge needed to address this error effectively. \n\nThank you for your patience, and we will keep you updated on the progress.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
+    "response": "Dear Priya Nair,\n\nThank you for reaching out and bringing this issue to our attention. I understand that the mobile app crashes when you try to access the Settings page, and I apologize for the inconvenience this has caused. I have escalated your ticket to our technical support team for further investigation. They will look into the 'Unexpected null pointer' error and work on a resolution as soon as possible. \n\nThank you for your patience, and please feel free to reach out if you have any further questions.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
   },
   {
     "ticket_id": "TKT-1003",
@@ -35,8 +35,8 @@
     "resolution_type": "escalate",
     "recommended_action": "Escalate the ticket to the account recovery team for further investigation into the 'Invalid credentials' issue.",
     "requires_human": true,
-    "resolution_reason": "The issue involves account access and requires a human agent to investigate the account status and resolve the login problem.",
-    "response": "Dear Amit,\n\nThank you for reaching out and I’m sorry to hear that you’re having trouble logging into your account. I understand how frustrating this can be. To assist you further, I will escalate your ticket to our account recovery team. They will investigate the 'Invalid credentials' issue and work towards resolving it as quickly as possible. \n\nThank you for your patience, and we’ll be in touch soon with an update.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
+    "resolution_reason": "The issue involves account access and may require a specialist to verify account status and resolve the login problem.",
+    "response": "Dear Amit,\n\nThank you for reaching out and I’m sorry to hear that you’re having trouble logging into your account. I understand how frustrating this can be. To ensure we resolve this issue effectively, I will escalate your ticket to our account recovery team. They will investigate the 'Invalid credentials' error and assist you further. \n\nThank you for your patience, and we’ll get back to you as soon as possible.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
   },
   {
     "ticket_id": "TKT-1004",
@@ -46,10 +46,10 @@
     "language": "English",
     "case_summary": "{\n  \"request_type\": \"cancel and refund\",\n  \"reason\": \"switching to a competitor because of price increase\",\n  \"refund_required\": true,\n  \"retention_opportunity\": false\n}",
     "resolution_type": "resolve",
-    "recommended_action": "Process the cancellation of Sneha Patel's annual plan and initiate the refund for the unused months due to the price increase.",
+    "recommended_action": "Process the cancellation of Sneha Patel's annual plan and initiate the refund for the unused months.",
     "requires_human": false,
     "resolution_reason": "The request is straightforward and can be handled directly by the system without needing human intervention.",
-    "response": "Dear Sneha Patel,\n\nThank you for reaching out to us. I understand that you wish to cancel your annual plan and request a refund for the unused months due to the recent price increase. We will process the cancellation of your plan and initiate the refund for the remaining months shortly. If you have any further questions or need assistance, please feel free to ask.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
+    "response": "Dear Sneha Patel,\n\nThank you for reaching out to us. I understand that you would like to cancel your annual plan and request a refund for the unused months due to the recent price increase. I have processed your cancellation and initiated the refund for the remaining months of your subscription. You should see the refund reflected in your account shortly.\n\nIf you have any further questions or need assistance, please feel free to reach out. We appreciate your time with us and wish you all the best.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
   },
   {
     "ticket_id": "TKT-1005",
@@ -57,12 +57,12 @@
     "category": "order_delivery",
     "priority": "high",
     "language": "English",
-    "case_summary": "{\n  \"issue\": \"Order was supposed to arrive yesterday but is still in transit\",\n  \"order_status\": \"In transit\",\n  \"delivery_problem\": true,\n  \"customer_request\": \"Check delivery status and provide estimated arrival time\"\n}",
+    "case_summary": "{\n  \"issue\": \"Order was supposed to arrive yesterday but is still in transit\",\n  \"order_status\": \"In transit\",\n  \"delivery_problem\": true,\n  \"customer_request\": \"Check the delivery status and provide an estimated arrival time\"\n}",
     "resolution_type": "escalate",
     "recommended_action": "Forward the ticket to the delivery support team for further investigation into the order status and estimated arrival time.",
     "requires_human": true,
-    "resolution_reason": "The order is marked as 'In transit' with a delivery problem, requiring a human agent to investigate and provide accurate information.",
-    "response": "Dear John,\n\nThank you for reaching out regarding your order #ORD-78421. I understand that it was supposed to arrive yesterday but is still marked as 'In transit.' To ensure you receive the most accurate information, I will escalate this issue to our delivery support team for further investigation. They will look into the status of your order and provide you with an estimated arrival time as soon as possible.\n\nThank you for your patience, and we will keep you updated.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
+    "resolution_reason": "The issue involves a delivery problem that requires a human agent to check the logistics and provide accurate information.",
+    "response": "Dear John,\n\nThank you for reaching out about your order #ORD-78421. I understand that it was supposed to arrive yesterday but is still showing as 'In transit.' To ensure you receive the most accurate information regarding the delivery status and estimated arrival time, I will escalate this issue to our delivery support team for further investigation. They will be in touch with you shortly.\n\nThank you for your patience, and please let me know if you have any other questions in the meantime.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
   },
   {
     "ticket_id": "TKT-1006",
@@ -75,7 +75,7 @@
     "recommended_action": "Provide a detailed comparison of the Basic and Pro plans, highlighting features relevant for a small team of 5 people.",
     "requires_human": false,
     "resolution_reason": "The customer can be assisted with a clear explanation of the plan differences, which can be provided through existing resources.",
-    "response": "Dear Fatima Khan,\n\nThank you for reaching out! I understand that you're looking for clarification on the differences between our Basic and Pro plans for your small team of 5 people. To assist you, I recommend checking out our detailed comparison chart available on our website. It highlights the key features of each plan, making it easier for you to determine which option best suits your team's needs. If you have any further questions, feel free to ask!\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
+    "response": "Dear Fatima Khan,\n\nThank you for reaching out! I understand that you're looking for clarification on the differences between our Basic and Pro plans for your small team of 5 people. To assist you, I recommend checking our detailed comparison chart available on our website. It outlines the key features of both plans, helping you determine which one best suits your team's needs. If you have any further questions after reviewing the information, feel free to ask!\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
   },
   {
     "ticket_id": "TKT-1007",
@@ -99,9 +99,9 @@
     "case_summary": "{\n  \"issue\": \"Billed for an upgrade that was never requested\",\n  \"amount\": \"$149.00\",\n  \"transaction_count\": 1,\n  \"refund_required\": true\n}",
     "resolution_type": "resolve",
     "recommended_action": "Process the refund of $149.00 and confirm that auto-renew is turned off.",
-    "requires_human": false,
-    "resolution_reason": "The issue is straightforward and can be resolved by processing the refund and updating the customer's account settings.",
-    "response": "Dear Emily,\n\nThank you for reaching out regarding the unexpected charge of $149.00 for an upgrade you did not request. I understand your concern, and I’m here to help. We will process a refund of $149.00 to your account, and I can confirm that the auto-renew feature has been turned off. You should see the refund reflected in your account shortly.\n\nIf you have any further questions or need assistance, please feel free to ask.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
+    "requires_human": true,
+    "resolution_reason": "The customer has requested a refund for a charge they did not authorize, which requires human intervention to process the refund and confirm account settings.",
+    "response": "Dear Emily,\n\nThank you for reaching out regarding the unexpected charge of $149.00 for an upgrade you did not request. I understand your concern, and I will process a refund for that amount immediately. Additionally, I will ensure that the auto-renew feature is turned off for your account. You will receive a confirmation once these actions are completed.\n\nIf you have any further questions or need assistance, please feel free to ask.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
   },
   {
     "ticket_id": "TKT-1009",
@@ -111,10 +111,10 @@
     "language": "English",
     "case_summary": "{\n  \"issue\": \"Received wrong item (phone case instead of laptop case)\",\n  \"order_status\": \"unknown\",\n  \"delivery_problem\": true,\n  \"customer_request\": \"Arrange a replacement shipment as soon as possible.\"\n}",
     "resolution_type": "resolve",
-    "recommended_action": "Arrange for a replacement shipment of the laptop case and notify the customer of the action taken.",
-    "requires_human": true,
-    "resolution_reason": "The customer received the wrong item and has requested a replacement, which requires human intervention to process the order correctly.",
-    "response": "Dear David Okonkwo,\n\nThank you for reaching out and bringing this to our attention. I apologize for the mix-up with your order and understand how frustrating it can be to receive the wrong item. We will arrange for a replacement shipment of the laptop case you originally ordered, and you will receive a confirmation email with the tracking details shortly. \n\nIf you have any further questions or need assistance, please feel free to reach out.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
+    "recommended_action": "Arrange a replacement shipment for the laptop case and update the order status accordingly.",
+    "requires_human": false,
+    "resolution_reason": "The issue is straightforward and can be resolved by processing a replacement shipment without needing further information or human intervention.",
+    "response": "Dear David Okonkwo,\n\nThank you for reaching out to us. I apologize for the mix-up with your order and understand how frustrating it can be to receive the wrong item. We will arrange a replacement shipment for the laptop case you originally ordered and update the order status accordingly. You can expect to receive a confirmation email shortly.\n\nIf you have any further questions or concerns, please feel free to let us know.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
   },
   {
     "ticket_id": "TKT-1010",
@@ -124,9 +124,9 @@
     "language": "English",
     "case_summary": "{\n  \"issue\": \"Request to delete account and personal data\",\n  \"access_problem\": false,\n  \"verification_required\": true,\n  \"account_status\": \"active\"\n}",
     "resolution_type": "escalate",
-    "recommended_action": "Forward the request to the account deletion team for verification and processing.",
+    "recommended_action": "Forward the request to the account deletion team for processing after verifying the customer's identity.",
     "requires_human": true,
-    "resolution_reason": "The request involves account deletion and requires verification of the customer's identity before proceeding.",
-    "response": "Dear Ananya Iyer,\n\nThank you for reaching out regarding your request to delete your account and personal data. I understand the importance of ensuring your information is removed. I will forward your request to our account deletion team for verification and processing. They will reach out to you shortly to confirm your identity before proceeding with the deletion.\n\nIf you have any further questions or need assistance in the meantime, please feel free to ask.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
+    "resolution_reason": "The request involves account deletion and personal data removal, which requires human intervention to ensure compliance with data protection regulations.",
+    "response": "Dear Ananya Iyer,\n\nThank you for reaching out regarding your request to delete your account and personal data. To proceed with this request, we need to verify your identity first. I will escalate your request to our account deletion team, who will assist you further once your identity is confirmed. \n\nIf you have any questions or need assistance during this process, please feel free to reach out.\n\nBest regards,  \n[Your Name]  \nCustomer Support Team"
   }
 ]

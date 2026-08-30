@@ -9,7 +9,7 @@ import sys
 
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
-
+from pydantic import SecretStr
 
 def create_llm():
     """
@@ -28,7 +28,7 @@ def create_llm():
     # Load values from .env into environment variables.
     load_dotenv()
 
-    api_key = os.getenv("OPENAI_API_KEY")
+    api_key = os.getenv(key="OPENAI_API_KEY")
     if not api_key or api_key.strip() in {"", "your_api_key_here"}:
         print(
             "ERROR: OPENAI_API_KEY is missing.\n"
@@ -37,6 +37,9 @@ def create_llm():
         sys.exit(1)
 
     # Allow beginners to change the model without editing Python code.
-    model_name = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
+    model_name = os.getenv(key="OPENAI_MODEL", default="gpt-4o-mini")
 
-    return ChatOpenAI(model=model_name, temperature=0)
+    return ChatOpenAI(model=model_name, 
+                      api_key=SecretStr(api_key),
+                      temperature=0
+                      )
